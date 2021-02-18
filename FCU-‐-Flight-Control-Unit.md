@@ -48,4 +48,6 @@ Because of the few space available arround the display, the FCU electronic card 
 
 ## Electronic boards
 
+Available [here](../../blob/master/Electronic/fcu)
+
 # Software
