@@ -10,3 +10,6 @@ Main components will be :
 ## Tasks and progress (02/2021)
 * [[FCU|FCU]] (running)
 * *Next for later*
+
+## Tools
+* Electronic boards were design with KiCad.
