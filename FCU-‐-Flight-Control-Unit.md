@@ -40,11 +40,11 @@ Because of the few space available arround the display, the FCU electronic card 
 ### Control components
 |Name|Quantity|Reference|Brand|
 |----|--------|---------|-----|
-|Rotary encoder|4|EN11-HSB1AQ20|BI TECHNOLOGIES
+|Rotary encoder|4|[EN11-HSB1AQ20](https://www.ttelectronics.com/TTElectronics/media/ProductFiles/Encoders/Datasheets/EN11.pdf)|BI TECHNOLOGIES
 |Push black round buttons|3
 |Push buttons (push/pull on rotary encoders)|8
-|Korry buttons|3|Korry|Home made
-|Korry slim buttons|3|KorrySlim|Home made
+|Korry buttons|3|[Korry](../Korry)|Home made
+|Korry slim buttons|3| [KorrySlim](../Korry)|Home made
 
 ## Electronic boards
 
