@@ -7,6 +7,6 @@ Main components will be :
 * Home made cockpit parts
 * Arduino based electronic parts
 
-Tasks and progress (02/2021) :
-* [[FCU|FCU]]
+# Tasks and progress (02/2021)
+* [[FCU|FCU]] (running)
 * *Next for later*
