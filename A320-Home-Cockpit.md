@@ -8,7 +8,7 @@ Main components will be :
 * Arduino based electronic parts
 
 ## Tasks and progress (02/2021)
-* [[FCU|FCU]] (running)
+* [[FCU|FCU ‐ Flight Control Unit]] (running)
 * *Next for later*
 
 ## Tools
