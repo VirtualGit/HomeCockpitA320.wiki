@@ -1,5 +1,3 @@
-# A320 Home Cockpit
-
 Home page for my home cockpit project of the Airbus A320.
 It is the very begin of potentially very long project (many years).
 
