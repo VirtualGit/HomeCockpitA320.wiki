@@ -1,6 +1,6 @@
 # A320 Home Cockpit
 
-This is a home cockpit project of the Airbus A320.
+Home page for my home cockpit project of the Airbus A320.
 It is the very begin of potentially very long project (many years).
 
 Main components will be :
@@ -8,3 +8,7 @@ Main components will be :
 * JeeHell software for A320 simulation
 * Home made cockpit parts
 * Arduino based electronic parts
+
+Tasks and progress (02/2021) :
+* [[FCU|FCU]]
+* *Next for later*
