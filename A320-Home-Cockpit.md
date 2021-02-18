@@ -12,4 +12,4 @@ Main components will be :
 * *Next for later*
 
 ## Tools
-* Electronic boards were design with KiCad.
+* Electronic boards were designed with KiCad.
