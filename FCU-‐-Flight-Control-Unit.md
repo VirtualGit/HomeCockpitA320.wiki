@@ -4,9 +4,9 @@
 * Common libraries and Arduino-Jeehell bridge : draft
 * Buy parts : partial, to test and validate PCB design
 * Prototype build : -
-* Tests :
+* Tests : -
 * Mechanical design : -
-* Final build and assembly
+* Final build and assembly : -
 
 
 # Electronic
