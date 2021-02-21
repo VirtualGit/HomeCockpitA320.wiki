@@ -34,6 +34,8 @@ Because of the few space available arround the display, the FCU electronic card 
 |Motherboard|JST Connector male header + wired female 2 pins|12|[JST XH](https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh1.pdf)|JST
 |Motherboard|JST Connector male header + wired female 4 pins|4|[JST XH](https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh1.pdf)|JST
 |Motherboard|JST Connector male header + wired female 6 pins|6|[JST XH](https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh1.pdf)|JST
+|Motherboard|Backlight MOSFET|1|[BS170](http://www.farnell.com/datasheets/2304244.pdf)|ON SEMICONDUCTOR
+|Motherboard|Voltage Regulator|1|[L7805](http://www.farnell.com/datasheets/2307057.pdf)|STMICROELECTRONICS
 
 ### Display board
 |Name|Quantity|Reference|Brand|
