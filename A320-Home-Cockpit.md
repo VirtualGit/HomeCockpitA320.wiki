@@ -11,5 +11,8 @@ Main components will be :
 * [[FCU|FCU ‐ Flight Control Unit]] (running)
 * *Next for later*
 
+## General architecture
+Coming soon
+
 ## Tools
 * Electronic boards were designed with KiCad.
