@@ -1,3 +1,14 @@
+# Status
+* PCB design : draft
+* Arduino program : draft
+* Common libraries and Arduino-Jeehell bridge : draft
+* Buy parts : partial, to test and validate PCB design
+* Prototype build : -
+* Tests :
+* Mechanical design : -
+* Final build and assembly
+
+
 # Electronic
 Because of the few space available arround the display, the FCU electronic card has been splited into two boards : 
 * Motherboard : Manage all stuff except display
@@ -51,3 +62,4 @@ Because of the few space available arround the display, the FCU electronic card 
 Available [here](../../blob/master/Electronic/fcu)
 
 # Software
+Soming later...
