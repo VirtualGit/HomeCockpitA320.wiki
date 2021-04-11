@@ -18,24 +18,29 @@ Because of the few space available arround the display, the FCU electronic card 
 ### Motherboard
 |Name|Quantity|Reference|Brand|
 |----|--------|---------|-----|
-|Motherboard|Arduino (model to be defined)|1||Arduino
-|Motherboard|7-segment driver|3|[MAX7219](https://datasheets.maximintegrated.com/en/ds/MAX7219-MAX7221.pdf)|Maxim Integrated
-|Motherboard|Resistor 100 kΩ|2
-|Motherboard|Resistor 53 kΩ|2
-|Motherboard|Resistor 8,2 kΩ|2
-|Motherboard|Resistor 15 kΩ|2
-|Motherboard|Resistor 22 kΩ|2
-|Motherboard|Resistor 33 kΩ|2
-|Motherboard|Resistor 47 kΩ|2
-|Motherboard|Resistor 68 kΩ|2
-|Motherboard|Resistor 91 kΩ|2
-|Motherboard|Resistor 120 kΩ|2
-|Motherboard|Resistor 150 kΩ|1
-|Motherboard|JST Connector male header + wired female 2 pins|12|[JST XH](https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh1.pdf)|JST
-|Motherboard|JST Connector male header + wired female 4 pins|4|[JST XH](https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh1.pdf)|JST
-|Motherboard|JST Connector male header + wired female 6 pins|6|[JST XH](https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh1.pdf)|JST
-|Motherboard|Backlight MOSFET|1|[BS170](http://www.farnell.com/datasheets/2304244.pdf)|ON SEMICONDUCTOR
-|Motherboard|Voltage Regulator|1|[L7805](http://www.farnell.com/datasheets/2307057.pdf)|STMICROELECTRONICS
+|Arduino Micro|1||Arduino
+|7-segment driver|2|[MAX7219](https://datasheets.maximintegrated.com/en/ds/MAX7219-MAX7221.pdf)|Maxim Integrated
+|Led driver|3|[TLC5917IN](https://www.ti.com/lit/ds/symlink/tlc5917.pdf?ts=1618129952798)|Texas Instrument
+|Resistor 100 kΩ|2
+|Resistor 53 kΩ|2
+|Resistor 8,2 kΩ|2
+|Resistor 15 kΩ|2
+|Resistor 22 kΩ|2
+|Resistor 33 kΩ|2
+|Resistor 47 kΩ|2
+|Resistor 68 kΩ|2
+|Resistor 91 kΩ|2
+|Resistor 120 kΩ|2
+|Resistor 150 kΩ|1
+|Capacitor 100 µF|1
+|Capacitor 10 µF|1
+|Capacitor 1 µF|3
+|Capacitor 0,1 µF|2
+|JST Connector male header + wired female 2 pins|12|[JST XH](https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh1.pdf)|JST
+|JST Connector male header + wired female 4 pins|4|[JST XH](https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh1.pdf)|JST
+|JST Connector male header + wired female 6 pins|6|[JST XH](https://www.jst.fr/core/file.get?path=doc/jst/family/pdf/exh1.pdf)|JST
+|Backlight MOSFET|1|[BS170](http://www.farnell.com/datasheets/2304244.pdf)|ON SEMICONDUCTOR
+|Voltage Regulator|1|[L7805](http://www.farnell.com/datasheets/2307057.pdf)|STMICROELECTRONICS
 
 ### Display board
 |Name|Quantity|Reference|Brand|
@@ -61,7 +66,7 @@ Because of the few space available arround the display, the FCU electronic card 
 
 ## Electronic boards
 
-Available [here](../../blob/master/Electronic/fcu)
+Available [here](https://github.com/VirtualGit/HomeCockpitA320/tree/master/Electronic/fcu)
 
 # Software
-Soming later...
+Coming later...
