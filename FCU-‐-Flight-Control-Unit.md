@@ -1,3 +1,11 @@
+# Electronic
+Because of the few space available arround the display, the FCU electronic card has been splited into two boards : 
+* Motherboard : Manage all stuff except display 
+* Display : support digits, leds and Pad leds for symbols and texts
+
+[<img src="https://raw.githubusercontent.com/VirtualGit/HomeCockpitA320/master/Images/fcu/pcb-mb.png" width="50%">](https://raw.githubusercontent.com/VirtualGit/HomeCockpitA320/master/Images/fcu/pcb-mb.png)
+[<img src="https://raw.githubusercontent.com/VirtualGit/HomeCockpitA320/master/Images/fcu/pcb-display.png" width="50%">](https://raw.githubusercontent.com/VirtualGit/HomeCockpitA320/master/Images/fcu/pcb-display.png)
+
 # Status
 * PCB design [95%] : draft v2
 * Arduino program [80%] : draft
@@ -7,12 +15,6 @@
 * Tests [10%] : -
 * Mechanical design [5%] : -
 * Final build and assembly [0%] : -
-
-
-# Electronic
-Because of the few space available arround the display, the FCU electronic card has been splited into two boards : 
-* Motherboard : Manage all stuff except display
-* Display : support digits, leds and Pad leds for symbols and texts
 
 ## Parts
 ### Motherboard
