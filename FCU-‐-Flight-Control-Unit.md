@@ -1,12 +1,12 @@
 # Status
-* PCB design : draft
-* Arduino program : draft
-* Common libraries and Arduino-Jeehell bridge : draft
-* Buy parts : partial, to test and validate PCB design
-* Prototype build : -
-* Tests : -
-* Mechanical design : -
-* Final build and assembly : -
+* PCB design [95%] : draft v2
+* Arduino program [80%] : draft
+* Common libraries and Arduino-Jeehell bridge [50%] : draft
+* Buy parts [50%] : partial, to test and validate PCB design
+* Prototype build [20%] : -
+* Tests [10%] : -
+* Mechanical design [5%] : -
+* Final build and assembly [0%] : -
 
 
 # Electronic
